@@ -3,65 +3,117 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Metodología · cdeluna.sec</title>
-<meta name="description" content="La metodología de pentesting de Cristian De Luna, fase por fase.">
-<meta property="og:title" content="Metodología · cdeluna.sec">
-<meta property="og:description" content="La metodología de pentesting de Cristian De Luna, fase por fase.">
-<meta name="theme-color" content="#04080f">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2304080f'/%3E%3Ctext x='5' y='22' font-family='monospace' font-size='16' font-weight='700' fill='%234d8dff'%3E%3E_%3C/text%3E%3C/svg%3E">
-<script>try{document.documentElement.dataset.lang=localStorage.getItem("cdl-lang")||"es"}catch(e){document.documentElement.dataset.lang="es"}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<title>Metodología, Cristian De Luna</title>
+<meta name="description" content="Cómo aborda Cristian De Luna una prueba de penetración, del alcance al re-test, y cómo practica en laboratorios.">
+<meta property="og:title" content="Metodología, Cristian De Luna">
+<meta property="og:description" content="Cómo aborda Cristian De Luna una prueba de penetración, del alcance al re-test, y cómo practica en laboratorios.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#050506">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23050506'/%3E%3Cpath d='M9 10l6 6-6 6M17 22h7' fill='none' stroke='%23d9dee3' stroke-width='2.6'/%3E%3C/svg%3E">
+<script>(function(r){try{var l=localStorage.getItem("cdl-lang"),t=localStorage.getItem("cdl-theme");if(l)r.dataset.lang=r.lang=l;if(t)r.dataset.theme=t}catch(e){}})(document.documentElement)</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=IBM+Plex+Mono&display=swap">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body data-page="methodology">
-<header class="nav">
-  <div class="wrap">
-    <a class="logo" href="index.html" aria-label="cdeluna.sec">cdeluna<b>.</b>sec<span class="cur"></span></a>
-    <nav class="links" id="links" aria-label="Principal"><a href="index.html" data-k="home"><span data-l="es">Inicio</span><span data-l="en">Home</span></a><a href="about.html" data-k="about"><span data-l="es">Sobre mí</span><span data-l="en">About</span></a><a href="projects.html" data-k="projects"><span data-l="es">Proyectos</span><span data-l="en">Projects</span></a><a href="services.html" data-k="services"><span data-l="es">Servicios</span><span data-l="en">Services</span></a><a href="methodology.html" data-k="methodology"><span data-l="es">Metodología</span><span data-l="en">Methodology</span></a><a href="writeups.html" data-k="writeups"><span data-l="es">Writeups</span><span data-l="en">Writeups</span></a><a href="certificates.html" data-k="certificates"><span data-l="es">Certificaciones</span><span data-l="en">Certificates</span></a><a href="contact.html" data-k="contact"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a></nav>
-    <div class="tools">
-      <button class="btn-ghost" id="langBtn" aria-label="Cambiar idioma / Change language">EN</button>
-      <button class="btn-ghost" id="tvBtn">Terminal</button>
-      <button class="btn-ghost menu-btn" id="menuBtn" aria-label="Menú">☰</button>
-    </div>
-  </div>
-</header>
+<body data-page="methodology" data-title-es="Metodología, Cristian De Luna" data-title-en="Methodology, Cristian De Luna">
+<a class="skip" href="#top"><span data-l="es">Saltar al contenido</span><span data-l="en" lang="en">Skip to content</span></a>
+<header class="nav"><div class="wrap">
+<a class="logo" href="index.html">cdeluna.sec</a>
+<nav id="links" aria-label="Principal"><a href="projects.html"><span data-l="es">Proyectos</span><span data-l="en" lang="en">Projects</span></a><a href="about.html"><span data-l="es">Sobre mí</span><span data-l="en" lang="en">About</span></a><a href="methodology.html" aria-current="page"><span data-l="es">Metodología</span><span data-l="en" lang="en">Methodology</span></a><a href="services.html"><span data-l="es">Servicios</span><span data-l="en" lang="en">Services</span></a><a href="contact.html"><span data-l="es">Contacto</span><span data-l="en" lang="en">Contact</span></a></nav>
+<div class="tools-nav">
+<button id="langBtn" type="button" aria-label="Switch to English">EN</button>
+<button id="themeBtn" type="button" aria-label="Cambiar entre modo oscuro y claro"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg></button>
+<button id="termBtn" type="button" aria-label="Terminal"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5l5 5-5 5M11 15h6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+<button id="menuBtn" type="button" aria-expanded="false" aria-controls="links"><span data-l="es">Menú</span><span data-l="en" lang="en">Menu</span></button>
+</div>
+</div></header>
 <main id="top">
-<section class="phero">
-  <div class="radar" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
-  <div class="wrap">
-    <div class="boot ld" style="justify-content:center;display:flex">[ OK ] <span>&nbsp;<span data-l="es">PROTOCOLO CARGADO</span><span data-l="en">PROTOCOL LOADED</span></span></div>
-    <h1 class="ld" style="animation-delay:.1s"><span class="glitch" data-l="es" data-text="Metodología">Metodología</span><span class="glitch" data-l="en" data-text="Methodology">Methodology</span></h1>
-    <p class="sub ld" style="animation-delay:.2s"><span data-l="es">Cómo abordo un pentest de principio a fin, y cómo practico en labs y CTF.</span><span data-l="en">How I approach a pentest from start to finish, and how I practice in labs and CTFs.</span></p>
-    <div class="mode" id="mode"><button data-m="pentest" class="on">Pentest</button><button data-m="ctf">CTF / Labs</button></div>
-  </div>
+<header class="wrap top"><h1><span data-l="es">Metodología</span><span data-l="en" lang="en">Methodology</span></h1><p class="lead"><span data-l="es">Así trabajo una prueba de penetración, desde el alcance hasta el re‑test. Todo esto se aplica solo con autorización por escrito, o en laboratorios hechos para practicar.</span><span data-l="en" lang="en">This is how I run a penetration test, from scope to retest. All of it applies only with written authorization, or in labs built for practice.</span></p></header>
+<section class="wrap folds">
+<details class="fold" id="pre" open>
+<summary><h3><span class="num">0</span><span data-l="es">Pre-acuerdo y alcance</span><span data-l="en" lang="en">Pre-engagement and scope</span></h3><p><span data-l="es">Carta de autorización y documento de alcance</span><span data-l="en" lang="en">Authorization letter and scope document</span></p></summary>
+<div class="fold-body">
+<p class="prose"><span data-l="es">Dejar claro qué se puede probar, cuándo y con qué límites. Sin autorización firmada no se toca nada.</span><span data-l="en" lang="en">Make clear what can be tested, when and within which limits. Nothing is touched without signed authorization.</span></p>
+<div class="cols2"><div><h4><span data-l="es">Qué reviso</span><span data-l="en" lang="en">What I check</span></h4><ul class="ticks"><li><span data-l="es">Activos dentro y fuera del alcance</span><span data-l="en" lang="en">In-scope and out-of-scope assets</span></li><li><span data-l="es">Ventanas de prueba y contactos de emergencia</span><span data-l="en" lang="en">Testing windows and emergency contacts</span></li><li><span data-l="es">Reglas: qué está permitido y qué no</span><span data-l="en" lang="en">Rules: what's allowed and what isn't</span></li><li><span data-l="es">Tipo de prueba: caja negra, gris o blanca</span><span data-l="en" lang="en">Test type: black, grey or white box</span></li></ul></div><div></div></div>
+</div></details>
+<details class="fold" id="recon">
+<summary><h3><span class="num">1</span><span data-l="es">Reconocimiento</span><span data-l="en" lang="en">Reconnaissance</span></h3><p><span data-l="es">Inventario de activos y servicios</span><span data-l="en" lang="en">Asset and service inventory</span></p></summary>
+<div class="fold-body">
+<p class="prose"><span data-l="es">Entender la superficie expuesta antes de probar nada: qué hosts, puertos, servicios y tecnologías existen.</span><span data-l="en" lang="en">Understand the exposed surface before testing anything: which hosts, ports, services and technologies exist.</span></p>
+<div class="cols2"><div><h4><span data-l="es">Qué reviso</span><span data-l="en" lang="en">What I check</span></h4><ul class="ticks"><li><span data-l="es">Puertos abiertos y versiones de servicios</span><span data-l="en" lang="en">Open ports and service versions</span></li><li><span data-l="es">Tecnologías del sitio web y del servidor</span><span data-l="en" lang="en">Website and server technologies</span></li><li><span data-l="es">Subdominios y hosts virtuales</span><span data-l="en" lang="en">Subdomains and virtual hosts</span></li><li><span data-l="es">Información pública del objetivo</span><span data-l="en" lang="en">Public information about the target</span></li></ul></div><div><h4><span data-l="es">Herramientas</span><span data-l="en" lang="en">Tools</span></h4><p>Nmap, ffuf, WhatWeb, crt.sh</p></div></div>
+</div></details>
+<details class="fold" id="enum">
+<summary><h3><span class="num">2</span><span data-l="es">Enumeración</span><span data-l="en" lang="en">Enumeration</span></h3><p><span data-l="es">Lista de posibles puntos de entrada</span><span data-l="en" lang="en">List of possible entry points</span></p></summary>
+<div class="fold-body">
+<p class="prose"><span data-l="es">Profundizar en cada servicio encontrado. Aquí es donde se gana o se pierde la mayoría de pruebas.</span><span data-l="en" lang="en">Dig into every service found. This is where most tests are won or lost.</span></p>
+<div class="cols2"><div><h4><span data-l="es">Qué reviso</span><span data-l="en" lang="en">What I check</span></h4><ul class="ticks"><li><span data-l="es">Acceso anónimo en FTP, SMB y NFS</span><span data-l="en" lang="en">Anonymous access on FTP, SMB and NFS</span></li><li><span data-l="es">Transferencias de zona DNS y SNMP con comunidades por defecto</span><span data-l="en" lang="en">DNS zone transfers and SNMP default communities</span></li><li><span data-l="es">Bases de datos expuestas (MySQL, MSSQL)</span><span data-l="en" lang="en">Exposed databases (MySQL, MSSQL)</span></li><li><span data-l="es">Rutas, parámetros y roles de la aplicación web</span><span data-l="en" lang="en">Web app paths, parameters and roles</span></li></ul></div><div><h4><span data-l="es">Herramientas</span><span data-l="en" lang="en">Tools</span></h4><p>smbclient, rpcclient, NetExec, ffuf, Burp Suite</p></div></div>
+</div></details>
+<details class="fold" id="vuln">
+<summary><h3><span class="num">3</span><span data-l="es">Análisis de vulnerabilidades</span><span data-l="en" lang="en">Vulnerability analysis</span></h3><p><span data-l="es">Hallazgos candidatos priorizados</span><span data-l="en" lang="en">Prioritized candidate findings</span></p></summary>
+<div class="fold-body">
+<p class="prose"><span data-l="es">Cruzar lo encontrado con fallos conocidos y revisar la lógica de la aplicación a mano.</span><span data-l="en" lang="en">Match what was found against known flaws and review the app's logic by hand.</span></p>
+<div class="cols2"><div><h4><span data-l="es">Qué reviso</span><span data-l="en" lang="en">What I check</span></h4><ul class="ticks"><li><span data-l="es">Versiones contra CVE públicos</span><span data-l="en" lang="en">Versions against public CVEs</span></li><li><span data-l="es">Control de acceso, autenticación e inyecciones (OWASP Top 10)</span><span data-l="en" lang="en">Access control, authentication and injections (OWASP Top 10)</span></li><li><span data-l="es">Configuraciones débiles y archivos expuestos</span><span data-l="en" lang="en">Weak configurations and exposed files</span></li><li><span data-l="es">Credenciales por defecto o reutilizadas</span><span data-l="en" lang="en">Default or reused credentials</span></li></ul></div><div><h4><span data-l="es">Herramientas</span><span data-l="en" lang="en">Tools</span></h4><p>Burp Suite, WPScan, searchsploit, NVD</p></div></div>
+</div></details>
+<details class="fold" id="val">
+<summary><h3><span class="num">4</span><span data-l="es">Validación controlada</span><span data-l="en" lang="en">Controlled validation</span></h3><p><span data-l="es">Hallazgos confirmados con evidencia</span><span data-l="en" lang="en">Confirmed findings with evidence</span></p></summary>
+<div class="fold-body">
+<p class="prose"><span data-l="es">Confirmar que cada hallazgo es real y medir su impacto, con la mínima intrusión posible y sin afectar la operación.</span><span data-l="en" lang="en">Confirm each finding is real and measure its impact, as unintrusively as possible and without disrupting operations.</span></p>
+<div class="cols2"><div><h4><span data-l="es">Qué reviso</span><span data-l="en" lang="en">What I check</span></h4><ul class="ticks"><li><span data-l="es">Prueba de concepto segura y reproducible</span><span data-l="en" lang="en">Safe, reproducible proof of concept</span></li><li><span data-l="es">Evidencia: capturas, peticiones y respuestas</span><span data-l="en" lang="en">Evidence: screenshots, requests and responses</span></li><li><span data-l="es">Nada de pruebas destructivas fuera de lo acordado</span><span data-l="en" lang="en">No destructive testing beyond what was agreed</span></li></ul></div><div><h4><span data-l="es">Herramientas</span><span data-l="en" lang="en">Tools</span></h4><p>Burp Suite, Metasploit, Impacket</p></div></div>
+</div></details>
+<details class="fold" id="post">
+<summary><h3><span class="num">5</span><span data-l="es">Post-explotación</span><span data-l="en" lang="en">Post-exploitation</span></h3><p><span data-l="es">Cadena de ataque completa y documentada</span><span data-l="en" lang="en">Full, documented attack chain</span></p></summary>
+<div class="fold-body">
+<p class="prose"><span data-l="es">Si el alcance lo permite, medir hasta dónde llegaría un atacante real: escalada de privilegios, movimiento y datos expuestos.</span><span data-l="en" lang="en">If the scope allows it, measure how far a real attacker would get: privilege escalation, movement and exposed data.</span></p>
+<div class="cols2"><div><h4><span data-l="es">Qué reviso</span><span data-l="en" lang="en">What I check</span></h4><ul class="ticks"><li><span data-l="es">Permisos mal configurados y privilegios excesivos</span><span data-l="en" lang="en">Misconfigured permissions and excessive privileges</span></li><li><span data-l="es">Credenciales guardadas o en historiales</span><span data-l="en" lang="en">Stored credentials or credentials in history files</span></li><li><span data-l="es">Limpieza de todo lo que se haya dejado en el sistema</span><span data-l="en" lang="en">Cleanup of anything left on the system</span></li></ul></div><div><h4><span data-l="es">Herramientas</span><span data-l="en" lang="en">Tools</span></h4><p>GTFOBins, LinPEAS, John, Hashcat</p></div></div>
+</div></details>
+<details class="fold" id="report">
+<summary><h3><span class="num">6</span><span data-l="es">Reporte</span><span data-l="en" lang="en">Reporting</span></h3><p><span data-l="es">Reporte técnico y ejecutivo</span><span data-l="en" lang="en">Technical and executive report</span></p></summary>
+<div class="fold-body">
+<p class="prose"><span data-l="es">Convertir lo técnico en decisiones. Un hallazgo que nadie entiende no se corrige.</span><span data-l="en" lang="en">Turn the technical into decisions. A finding nobody understands never gets fixed.</span></p>
+<div class="cols2"><div><h4><span data-l="es">Qué reviso</span><span data-l="en" lang="en">What I check</span></h4><ul class="ticks"><li><span data-l="es">Resumen ejecutivo para la gerencia</span><span data-l="en" lang="en">Executive summary for management</span></li><li><span data-l="es">Detalle técnico, severidad y evidencia por hallazgo</span><span data-l="en" lang="en">Technical detail, severity and evidence per finding</span></li><li><span data-l="es">Pasos de remediación concretos</span><span data-l="en" lang="en">Concrete remediation steps</span></li></ul></div><div><h4><span data-l="es">Herramientas</span><span data-l="en" lang="en">Tools</span></h4><p>SysReptor, D-Luna Learning</p></div></div>
+</div></details>
+<details class="fold" id="retest">
+<summary><h3><span class="num">7</span><span data-l="es">Re-test</span><span data-l="en" lang="en">Retest</span></h3><p><span data-l="es">Estado final de cada hallazgo</span><span data-l="en" lang="en">Final status of each finding</span></p></summary>
+<div class="fold-body">
+<p class="prose"><span data-l="es">Volver a probar lo corregido para confirmar que de verdad quedó cerrado.</span><span data-l="en" lang="en">Test the fixes again to confirm they actually closed the issue.</span></p>
+<div class="cols2"><div><h4><span data-l="es">Qué reviso</span><span data-l="en" lang="en">What I check</span></h4><ul class="ticks"><li><span data-l="es">Cada hallazgo marcado como cerrado, parcial o abierto</span><span data-l="en" lang="en">Each finding marked closed, partial or open</span></li><li><span data-l="es">Carta final de cierre</span><span data-l="en" lang="en">Final closure letter</span></li></ul></div><div></div></div>
+</div></details>
 </section>
-<div class="crumbs"><div class="wrap"><a href="index.html"><span data-l="es">Inicio</span><span data-l="en">Home</span></a> / <span><span data-l="es">Metodología</span><span data-l="en">Methodology</span></span></div></div>
-<section class="block">
-  <div class="wrap" id="mRoot"></div>
+<section class="wrap block split">
+<h2><span data-l="es">Cómo practico</span><span data-l="en" lang="en">How I practice</span></h2>
+<ol class="steps">
+<li><h3><span data-l="es">Enumerar todo</span><span data-l="en" lang="en">Enumerate everything</span></h3><p><span data-l="es">Antes de atacar nada, anoto cada puerto, servicio y versión.</span><span data-l="en" lang="en">Before attacking anything, I note every port, service and version.</span></p></li>
+<li><h3><span data-l="es">Hipótesis</span><span data-l="en" lang="en">Hypothesis</span></h3><p><span data-l="es">Elijo el punto de entrada más probable y por qué.</span><span data-l="en" lang="en">I pick the most likely entry point and why.</span></p></li>
+<li><h3><span data-l="es">Intentar primero</span><span data-l="en" lang="en">Try first</span></h3><p><span data-l="es">Me equivoco solo antes de buscar ayuda. Ahí es donde más aprendo.</span><span data-l="en" lang="en">I fail on my own before looking for help. That's where I learn the most.</span></p></li>
+<li><h3><span data-l="es">Documentar</span><span data-l="en" lang="en">Document</span></h3><p><span data-l="es">Notas en tiempo real, luego writeup y flashcards.</span><span data-l="en" lang="en">Live notes, then a writeup and flashcards.</span></p></li>
+<li><h3><span data-l="es">Repasar los gaps</span><span data-l="en" lang="en">Review the gaps</span></h3><p><span data-l="es">Lo que no dominé se convierte en práctica dirigida.</span><span data-l="en" lang="en">What I didn't master becomes targeted practice.</span></p></li>
+</ol>
+</section>
+<section class="wrap block">
+<h2><span data-l="es">En qué entreno</span><span data-l="en" lang="en">What I train</span></h2>
+<ul class="areas">
+<li><h3><span data-l="es">Servicios de red</span><span data-l="en" lang="en">Network services</span></h3><p><span data-l="es">FTP, SMB, NFS, DNS, SNMP y bases de datos. La base de la CJCA y de casi cualquier máquina.</span><span data-l="en" lang="en">FTP, SMB, NFS, DNS, SNMP and databases. The core of the CJCA and almost every machine.</span></p><p class="tools">Nmap, smbclient, NetExec</p></li>
+<li><h3><span data-l="es">Aplicaciones web</span><span data-l="en" lang="en">Web applications</span></h3><p><span data-l="es">Mi área principal. Control de acceso, autenticación, inyecciones y CMS como WordPress.</span><span data-l="en" lang="en">My main area. Access control, authentication, injections and CMSs like WordPress.</span></p><p class="tools">Burp Suite, ffuf, WPScan</p></li>
+<li><h3><span data-l="es">Escalada de privilegios</span><span data-l="en" lang="en">Privilege escalation</span></h3><p><span data-l="es">Linux y Windows: permisos, servicios mal configurados y credenciales olvidadas.</span><span data-l="en" lang="en">Linux and Windows: permissions, misconfigured services and forgotten credentials.</span></p><p class="tools">GTFOBins, LinPEAS</p></li>
+<li><h3><span data-l="es">Cracking y criptografía</span><span data-l="en" lang="en">Cracking and crypto</span></h3><p><span data-l="es">Identificar hashes, codificaciones y archivos protegidos que aparecen en los retos.</span><span data-l="en" lang="en">Identifying hashes, encodings and protected files that show up in challenges.</span></p><p class="tools">John, Hashcat, CyberChef</p></li>
+<li><h3><span data-l="es">Forense</span><span data-l="en" lang="en">Forensics</span></h3><p><span data-l="es">Retos de análisis de archivos e imágenes, como los del bootcamp CTF del ITLA.</span><span data-l="en" lang="en">File and image analysis challenges, like the ones in ITLA's CTF bootcamp.</span></p><p class="tools">ExifTool, binwalk, strings</p></li>
+<li><h3><span data-l="es">Tráfico de red</span><span data-l="en" lang="en">Network traffic</span></h3><p><span data-l="es">Leer capturas, seguir conversaciones y encontrar lo que no debería viajar en claro.</span><span data-l="en" lang="en">Reading captures, following conversations and spotting what shouldn't travel in clear text.</span></p><p class="tools">Wireshark, tcpdump</p></li>
+<li><h3><span data-l="es">Defensa y SIEM</span><span data-l="en" lang="en">Defense and SIEM</span></h3><p><span data-l="es">Triage de alertas y logs. Ver el ataque desde el otro lado mejora mis reportes.</span><span data-l="en" lang="en">Alert and log triage. Seeing attacks from the other side improves my reports.</span></p><p class="tools">Elastic, Wazuh, TheHive</p></li>
+<li><h3><span data-l="es">Reporte</span><span data-l="en" lang="en">Reporting</span></h3><p><span data-l="es">Cada máquina termina en notas, writeup y flashcards para no olvidar lo aprendido.</span><span data-l="en" lang="en">Every machine ends in notes, a writeup and flashcards so nothing learned gets lost.</span></p><p class="tools">SysReptor, D-Luna Learning</p></li>
+</ul>
+<p class="note"><span data-l="es">Practico en HTB Labs, HTB Academy, HTB Sherlocks, TryHackMe, LetsDefend, CyberDefenders y los CTF del ITLA.</span><span data-l="en" lang="en">I practice on HTB Labs, HTB Academy, HTB Sherlocks, TryHackMe, LetsDefend, CyberDefenders and ITLA's CTFs.</span></p>
 </section>
 </main>
-<footer>
-  <div class="logo">cdeluna<b>.</b>sec</div>
-  <p><span data-l="es">Pentesting web, auditorías de seguridad y desarrollo. Santo Domingo, República Dominicana.</span><span data-l="en">Web pentesting, security audits and development. Santo Domingo, Dominican Republic.</span></p>
-  <div class="socials"><a href="https://github.com/cdelunasec" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a><a href="https://www.linkedin.com/in/cristian-de-luna-a615993aa" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21h-4z"/></svg></a><a href="https://profile.hackthebox.com/profile/019d363d-97a9-7000-80f8-97a98ddf913b" target="_blank" rel="noopener" aria-label="Hack The Box" title="Hack The Box"><svg viewBox="0 0 24 24"><path d="M12 1.5 2.9 6.75v10.5L12 22.5l9.1-5.25V6.75zm0 2.3 6.9 3.98L12 11.76 5.1 7.78zM4.9 9.5l6.1 3.52v7.03l-6.1-3.52zm8.1 10.55v-7.03l6.1-3.52v7.03z"/></svg></a><a href="https://www.credly.com/users/cristian-de-luna.58042586" target="_blank" rel="noopener" aria-label="Credly" title="Credly"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-4 12.74V22l4-2 4 2v-7.26A7 7 0 0 0 12 2zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2.2-.9 1.83-2 .3 1.45 1.41-.34 2 1.79-.94 1.79.94-.34-2 1.45-1.41-2-.3z"/></svg></a><a href="https://wa.me/18492591279" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp" data-wa><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .78.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.13-1.47-.73-1.7-.81-.23-.08-.4-.13-.56.12-.17.25-.64.81-.79.98-.14.17-.29.19-.54.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.33.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1s.9 2.43 1.02 2.6c.13.17 1.77 2.7 4.29 3.79 1.6.69 2.22.75 3.02.63.49-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg></a></div>
-  <div class="sm">© 2026 Cristian De Luna · cdeluna.sec@gmail.com</div>
-</footer>
-<button class="bot-btn" id="botBtn" aria-label="Selene"><span>☾</span> Selene</button>
-<div class="bot" id="bot" hidden>
-  <header><div>Selene<small><span data-l="es">ASISTENTE DEL PORTAFOLIO</span><span data-l="en">PORTFOLIO ASSISTANT</span></small></div><button id="botX" aria-label="Cerrar">×</button></header>
-  <div class="msgs" id="botMsgs"></div>
-  <div class="chips" id="botChips"></div>
-</div>
-<div class="tboot" id="tboot" hidden></div>
-<div class="tdock" id="tdock" hidden>
-  <div class="grip" id="grip" title="Arrastra para cambiar el ancho"></div>
-  <div class="t-head"><i></i><i></i><i></i><span>deluna@kali: ~/portfolio</span><b>● LIVE</b></div>
-  <div class="t-out" id="tOut"></div>
-  <div class="t-in"><span class="pl">┌──(deluna㉿kali)-[~/portfolio]</span><div class="row"><span class="pl">└─$</span><input id="tIn" autocomplete="off" spellcheck="false" aria-label="Comando" placeholder="type: help"></div></div>
-</div>
-<script src="assets/js/main.js"></script>
-<script src="assets/js/methodology.js"></script>
+<footer><div class="wrap">
+<p>Cristian De Luna<br><span>Santo Domingo, República Dominicana</span></p>
+<ul>
+<li><a href="https://github.com/cdelunasec" target="_blank" rel="noopener">GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/cristian-de-luna-a615993aa" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://profile.hackthebox.com/profile/019d363d-97a9-7000-80f8-97a98ddf913b" target="_blank" rel="noopener">Hack The Box</a></li>
+<li><a href="https://www.credly.com/users/cristian-de-luna.58042586" target="_blank" rel="noopener">Credly</a></li>
+</ul>
+</div></footer>
+<button class="selene-btn" id="seleneBtn" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13.5 2.6a7.6 7.6 0 1 0 4 10.2A6.4 6.4 0 0 1 13.5 2.6z" fill="currentColor"/></svg><span>Selene</span></button>
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>

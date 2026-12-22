@@ -3,75 +3,145 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Servicios · cdeluna.sec</title>
-<meta name="description" content="Servicios de seguridad y desarrollo de Cristian De Luna, con contratación directa por WhatsApp.">
-<meta property="og:title" content="Servicios · cdeluna.sec">
-<meta property="og:description" content="Servicios de seguridad y desarrollo de Cristian De Luna, con contratación directa por WhatsApp.">
-<meta name="theme-color" content="#04080f">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2304080f'/%3E%3Ctext x='5' y='22' font-family='monospace' font-size='16' font-weight='700' fill='%234d8dff'%3E%3E_%3C/text%3E%3C/svg%3E">
-<script>try{document.documentElement.dataset.lang=localStorage.getItem("cdl-lang")||"es"}catch(e){document.documentElement.dataset.lang="es"}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<title>Servicios, Cristian De Luna</title>
+<meta name="description" content="Pentesting web, auditorías de seguridad, hardening y desarrollo web en Santo Domingo y remoto.">
+<meta property="og:title" content="Servicios, Cristian De Luna">
+<meta property="og:description" content="Pentesting web, auditorías de seguridad, hardening y desarrollo web en Santo Domingo y remoto.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#050506">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23050506'/%3E%3Cpath d='M9 10l6 6-6 6M17 22h7' fill='none' stroke='%23d9dee3' stroke-width='2.6'/%3E%3C/svg%3E">
+<script>(function(r){try{var l=localStorage.getItem("cdl-lang"),t=localStorage.getItem("cdl-theme");if(l)r.dataset.lang=r.lang=l;if(t)r.dataset.theme=t}catch(e){}})(document.documentElement)</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=IBM+Plex+Mono&display=swap">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body data-page="services">
-<header class="nav">
-  <div class="wrap">
-    <a class="logo" href="index.html" aria-label="cdeluna.sec">cdeluna<b>.</b>sec<span class="cur"></span></a>
-    <nav class="links" id="links" aria-label="Principal"><a href="index.html" data-k="home"><span data-l="es">Inicio</span><span data-l="en">Home</span></a><a href="about.html" data-k="about"><span data-l="es">Sobre mí</span><span data-l="en">About</span></a><a href="projects.html" data-k="projects"><span data-l="es">Proyectos</span><span data-l="en">Projects</span></a><a href="services.html" data-k="services"><span data-l="es">Servicios</span><span data-l="en">Services</span></a><a href="methodology.html" data-k="methodology"><span data-l="es">Metodología</span><span data-l="en">Methodology</span></a><a href="writeups.html" data-k="writeups"><span data-l="es">Writeups</span><span data-l="en">Writeups</span></a><a href="certificates.html" data-k="certificates"><span data-l="es">Certificaciones</span><span data-l="en">Certificates</span></a><a href="contact.html" data-k="contact"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a></nav>
-    <div class="tools">
-      <button class="btn-ghost" id="langBtn" aria-label="Cambiar idioma / Change language">EN</button>
-      <button class="btn-ghost" id="tvBtn">Terminal</button>
-      <button class="btn-ghost menu-btn" id="menuBtn" aria-label="Menú">☰</button>
-    </div>
-  </div>
-</header>
+<body data-page="services" data-title-es="Servicios, Cristian De Luna" data-title-en="Services, Cristian De Luna">
+<a class="skip" href="#top"><span data-l="es">Saltar al contenido</span><span data-l="en" lang="en">Skip to content</span></a>
+<header class="nav"><div class="wrap">
+<a class="logo" href="index.html">cdeluna.sec</a>
+<nav id="links" aria-label="Principal"><a href="projects.html"><span data-l="es">Proyectos</span><span data-l="en" lang="en">Projects</span></a><a href="about.html"><span data-l="es">Sobre mí</span><span data-l="en" lang="en">About</span></a><a href="methodology.html"><span data-l="es">Metodología</span><span data-l="en" lang="en">Methodology</span></a><a href="services.html" aria-current="page"><span data-l="es">Servicios</span><span data-l="en" lang="en">Services</span></a><a href="contact.html"><span data-l="es">Contacto</span><span data-l="en" lang="en">Contact</span></a></nav>
+<div class="tools-nav">
+<button id="langBtn" type="button" aria-label="Switch to English">EN</button>
+<button id="themeBtn" type="button" aria-label="Cambiar entre modo oscuro y claro"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg></button>
+<button id="termBtn" type="button" aria-label="Terminal"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5l5 5-5 5M11 15h6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+<button id="menuBtn" type="button" aria-expanded="false" aria-controls="links"><span data-l="es">Menú</span><span data-l="en" lang="en">Menu</span></button>
+</div>
+</div></header>
 <main id="top">
-<section class="phero">
-  <div class="radar" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
-  <div class="wrap">
-    <div class="boot ld" style="justify-content:center;display:flex">[ OK ] <span>&nbsp;<span data-l="es">CATÁLOGO DISPONIBLE</span><span data-l="en">CATALOG AVAILABLE</span></span></div>
-    <h1 class="ld" style="animation-delay:.1s"><span class="glitch" data-l="es" data-text="Servicios">Servicios</span><span class="glitch" data-l="en" data-text="Services">Services</span></h1>
-    <p class="sub ld" style="animation-delay:.2s"><span data-l="es">Elige un servicio para ver qué incluye y contrátalo directo por WhatsApp.</span><span data-l="en">Pick a service to see what's included and hire it straight on WhatsApp.</span></p>
-    
-  </div>
+<header class="wrap top"><h1><span data-l="es">Servicios</span><span data-l="en" lang="en">Services</span></h1><p class="lead"><span data-l="es">Abre el que te interese para ver qué incluye. La cotización depende del alcance.</span><span data-l="en" lang="en">Open the one you're interested in to see what it includes. Pricing depends on scope.</span></p></header>
+<section class="wrap folds"><h2 class="group"><span data-l="es">Seguridad</span><span data-l="en" lang="en">Security</span></h2>
+<details class="fold" id="pentest-web">
+<summary><h3><span data-l="es">Pentesting web autorizado</span><span data-l="en" lang="en">Authorized web pentest</span></h3><p><span data-l="es">Pruebas manuales sobre tu aplicación: inyecciones, control de acceso, autenticación y lógica de negocio.</span><span data-l="en" lang="en">Manual testing of your application: injections, access control, authentication and business logic.</span></p></summary>
+<div class="fold-body">
+<p class="prose"><span data-l="es">Una prueba de penetración enfocada en tu aplicación web, siempre con autorización firmada y alcance definido. Busco fallos que un escáner no ve, como saltarse un control de acceso, manipular un precio o leer datos de otro usuario.</span><span data-l="en" lang="en">A penetration test focused on your web application, always with signed authorization and a defined scope. I look for flaws a scanner can't see, like bypassing access control, tampering with a price or reading another user's data.</span></p>
+<div class="cols3">
+<div><h4><span data-l="es">Qué incluye</span><span data-l="en" lang="en">What's included</span></h4><ul class="ticks"><li><span data-l="es">Reconocimiento y mapeo de la superficie</span><span data-l="en" lang="en">Reconnaissance and attack-surface mapping</span></li><li><span data-l="es">Inyecciones SQL, comandos y XSS</span><span data-l="en" lang="en">SQL, command and XSS injections</span></li><li><span data-l="es">Control de acceso e IDOR</span><span data-l="en" lang="en">Access control and IDOR</span></li><li><span data-l="es">Validación segura del impacto</span><span data-l="en" lang="en">Safe impact validation</span></li></ul></div>
+<div><h4><span data-l="es">Qué recibes</span><span data-l="en" lang="en">What you get</span></h4><ul class="ticks"><li><span data-l="es">Reporte técnico y ejecutivo</span><span data-l="en" lang="en">Technical and executive report</span></li><li><span data-l="es">Prueba de concepto de cada hallazgo</span><span data-l="en" lang="en">Proof of concept for each finding</span></li><li><span data-l="es">Re-test de lo corregido</span><span data-l="en" lang="en">Retest of fixes</span></li></ul></div>
+<div><h4><span data-l="es">Ideal para</span><span data-l="en" lang="en">Best for</span></h4><ul class="ticks"><li><span data-l="es">Startups y SaaS</span><span data-l="en" lang="en">Startups and SaaS</span></li><li><span data-l="es">Apps con login y pagos</span><span data-l="en" lang="en">Apps with login and payments</span></li></ul></div>
+</div>
+<a class="btn" href="https://wa.me/18492591279?text=Hola%20Cristian%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20el%20servicio%20de%20Pentesting%20web%20autorizado.%20%C2%BFPodemos%20hablar%3F" data-href-es="https://wa.me/18492591279?text=Hola%20Cristian%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20el%20servicio%20de%20Pentesting%20web%20autorizado.%20%C2%BFPodemos%20hablar%3F" data-href-en="https://wa.me/18492591279?text=Hi%20Cristian%2C%20I%20saw%20your%20portfolio%20and%20I%27m%20interested%20in%20your%20Authorized%20web%20pentest%20service.%20Can%20we%20talk%3F" target="_blank" rel="noopener"><span data-l="es">Consultar por WhatsApp</span><span data-l="en" lang="en">Ask on WhatsApp</span></a>
+</div></details>
+<details class="fold" id="auditoria-web">
+<summary><h3><span data-l="es">Auditoría de seguridad web</span><span data-l="en" lang="en">Web security audit</span></h3><p><span data-l="es">Sitios WordPress y a medida: plugins vulnerables, archivos expuestos, enumeración de usuarios y configuraciones débiles.</span><span data-l="en" lang="en">WordPress and custom sites: vulnerable plugins, exposed files, user enumeration and weak configurations.</span></p></summary>
+<div class="fold-body">
+<p class="prose"><span data-l="es">Reviso tu sitio como lo haría alguien que lo quiere atacar. En WordPress esto incluye plugins y temas desactualizados, usuarios enumerables, logs de depuración expuestos y listado de directorios, que son fallos que he encontrado en sitios reales.</span><span data-l="en" lang="en">I review your site the way someone trying to attack it would. On WordPress this includes outdated plugins and themes, enumerable users, exposed debug logs and directory listing, issues I have found on real sites.</span></p>
+<div class="cols3">
+<div><h4><span data-l="es">Qué incluye</span><span data-l="en" lang="en">What's included</span></h4><ul class="ticks"><li><span data-l="es">Enumeración de plugins, temas y usuarios</span><span data-l="en" lang="en">Plugin, theme and user enumeration</span></li><li><span data-l="es">Búsqueda de archivos y backups expuestos</span><span data-l="en" lang="en">Search for exposed files and backups</span></li><li><span data-l="es">Revisión de cabeceras y HTTPS</span><span data-l="en" lang="en">Header and HTTPS review</span></li><li><span data-l="es">Pruebas de XSS y configuraciones débiles</span><span data-l="en" lang="en">XSS and weak configuration testing</span></li></ul></div>
+<div><h4><span data-l="es">Qué recibes</span><span data-l="en" lang="en">What you get</span></h4><ul class="ticks"><li><span data-l="es">Reporte con evidencia y capturas</span><span data-l="en" lang="en">Report with evidence and screenshots</span></li><li><span data-l="es">Pasos de corrección para tu desarrollador</span><span data-l="en" lang="en">Fix steps for your developer</span></li><li><span data-l="es">Re-test incluido</span><span data-l="en" lang="en">Retest included</span></li></ul></div>
+<div><h4><span data-l="es">Ideal para</span><span data-l="en" lang="en">Best for</span></h4><ul class="ticks"><li><span data-l="es">Negocios con sitio WordPress</span><span data-l="en" lang="en">Businesses running WordPress</span></li><li><span data-l="es">Tiendas en línea</span><span data-l="en" lang="en">Online stores</span></li></ul></div>
+</div>
+<a class="btn" href="https://wa.me/18492591279?text=Hola%20Cristian%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20el%20servicio%20de%20Auditor%C3%ADa%20de%20seguridad%20web.%20%C2%BFPodemos%20hablar%3F" data-href-es="https://wa.me/18492591279?text=Hola%20Cristian%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20el%20servicio%20de%20Auditor%C3%ADa%20de%20seguridad%20web.%20%C2%BFPodemos%20hablar%3F" data-href-en="https://wa.me/18492591279?text=Hi%20Cristian%2C%20I%20saw%20your%20portfolio%20and%20I%27m%20interested%20in%20your%20Web%20security%20audit%20service.%20Can%20we%20talk%3F" target="_blank" rel="noopener"><span data-l="es">Consultar por WhatsApp</span><span data-l="en" lang="en">Ask on WhatsApp</span></a>
+</div></details>
+<details class="fold" id="escaneo">
+<summary><h3><span data-l="es">Escaneo de vulnerabilidades</span><span data-l="en" lang="en">Vulnerability scanning</span></h3><p><span data-l="es">Reviso puertos, servicios y versiones expuestas de tu infraestructura y te entrego un reporte de riesgos priorizado.</span><span data-l="en" lang="en">I review exposed ports, services and versions across your infrastructure and deliver a prioritized risk report.</span></p></summary>
+<div class="fold-body">
+<p class="prose"><span data-l="es">Un escaneo externo e interno, si aplica, para saber qué ve un atacante cuando mira tu red o tu servidor. Combino herramientas automáticas con verificación manual para descartar falsos positivos, así el reporte solo trae lo que de verdad importa.</span><span data-l="en" lang="en">An external, and internal if needed, scan to learn what an attacker sees when looking at your network or server. I combine automated tools with manual verification to rule out false positives, so the report only includes what actually matters.</span></p>
+<div class="cols3">
+<div><h4><span data-l="es">Qué incluye</span><span data-l="en" lang="en">What's included</span></h4><ul class="ticks"><li><span data-l="es">Descubrimiento de puertos y servicios</span><span data-l="en" lang="en">Port and service discovery</span></li><li><span data-l="es">Detección de versiones y CVE conocidos</span><span data-l="en" lang="en">Version and known CVE detection</span></li><li><span data-l="es">Verificación manual de hallazgos</span><span data-l="en" lang="en">Manual verification of findings</span></li><li><span data-l="es">Clasificación por severidad</span><span data-l="en" lang="en">Severity rating</span></li></ul></div>
+<div><h4><span data-l="es">Qué recibes</span><span data-l="en" lang="en">What you get</span></h4><ul class="ticks"><li><span data-l="es">Reporte PDF con hallazgos</span><span data-l="en" lang="en">PDF report with findings</span></li><li><span data-l="es">Lista de acciones priorizadas</span><span data-l="en" lang="en">Prioritized action list</span></li><li><span data-l="es">Sesión corta para explicar resultados</span><span data-l="en" lang="en">Short walkthrough of results</span></li></ul></div>
+<div><h4><span data-l="es">Ideal para</span><span data-l="en" lang="en">Best for</span></h4><ul class="ticks"><li><span data-l="es">Pymes con servidores propios</span><span data-l="en" lang="en">SMBs with their own servers</span></li><li><span data-l="es">Antes de lanzar un sistema</span><span data-l="en" lang="en">Before launching a system</span></li></ul></div>
+</div>
+<a class="btn" href="https://wa.me/18492591279?text=Hola%20Cristian%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20el%20servicio%20de%20Escaneo%20de%20vulnerabilidades.%20%C2%BFPodemos%20hablar%3F" data-href-es="https://wa.me/18492591279?text=Hola%20Cristian%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20el%20servicio%20de%20Escaneo%20de%20vulnerabilidades.%20%C2%BFPodemos%20hablar%3F" data-href-en="https://wa.me/18492591279?text=Hi%20Cristian%2C%20I%20saw%20your%20portfolio%20and%20I%27m%20interested%20in%20your%20Vulnerability%20scanning%20service.%20Can%20we%20talk%3F" target="_blank" rel="noopener"><span data-l="es">Consultar por WhatsApp</span><span data-l="en" lang="en">Ask on WhatsApp</span></a>
+</div></details>
+<details class="fold" id="cloud">
+<summary><h3><span data-l="es">Revisión de configuración cloud</span><span data-l="en" lang="en">Cloud config review</span></h3><p><span data-l="es">Claves de Supabase expuestas, políticas RLS, almacenamiento público e IP de origen filtrada detrás de Cloudflare.</span><span data-l="en" lang="en">Exposed Supabase keys, RLS policies, public storage and origin IP leaks behind Cloudflare.</span></p></summary>
+<div class="fold-body">
+<p class="prose"><span data-l="es">Muchas apps modernas hechas con Supabase, Firebase o Lovable salen a producción con la base de datos abierta. Reviso tus políticas de acceso, claves expuestas en el frontend y si tu servidor real se puede encontrar aunque estés detrás de Cloudflare.</span><span data-l="en" lang="en">Many modern apps built with Supabase, Firebase or Lovable ship with the database wide open. I review your access policies, keys exposed in the frontend and whether your real server can be found even behind Cloudflare.</span></p>
+<div class="cols3">
+<div><h4><span data-l="es">Qué incluye</span><span data-l="en" lang="en">What's included</span></h4><ul class="ticks"><li><span data-l="es">Revisión de políticas RLS</span><span data-l="en" lang="en">RLS policy review</span></li><li><span data-l="es">Claves y secretos en el frontend</span><span data-l="en" lang="en">Keys and secrets in the frontend</span></li><li><span data-l="es">Buckets y almacenamiento público</span><span data-l="en" lang="en">Buckets and public storage</span></li><li><span data-l="es">Fuga de IP de origen</span><span data-l="en" lang="en">Origin IP leakage</span></li></ul></div>
+<div><h4><span data-l="es">Qué recibes</span><span data-l="en" lang="en">What you get</span></h4><ul class="ticks"><li><span data-l="es">Reporte con riesgos y correcciones</span><span data-l="en" lang="en">Report with risks and fixes</span></li><li><span data-l="es">Políticas sugeridas listas para aplicar</span><span data-l="en" lang="en">Suggested policies ready to apply</span></li></ul></div>
+<div><h4><span data-l="es">Ideal para</span><span data-l="en" lang="en">Best for</span></h4><ul class="ticks"><li><span data-l="es">Apps hechas con Supabase o Lovable</span><span data-l="en" lang="en">Apps built on Supabase or Lovable</span></li><li><span data-l="es">MVPs antes de crecer</span><span data-l="en" lang="en">MVPs before scaling</span></li></ul></div>
+</div>
+<a class="btn" href="https://wa.me/18492591279?text=Hola%20Cristian%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20el%20servicio%20de%20Revisi%C3%B3n%20de%20configuraci%C3%B3n%20cloud.%20%C2%BFPodemos%20hablar%3F" data-href-es="https://wa.me/18492591279?text=Hola%20Cristian%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20el%20servicio%20de%20Revisi%C3%B3n%20de%20configuraci%C3%B3n%20cloud.%20%C2%BFPodemos%20hablar%3F" data-href-en="https://wa.me/18492591279?text=Hi%20Cristian%2C%20I%20saw%20your%20portfolio%20and%20I%27m%20interested%20in%20your%20Cloud%20config%20review%20service.%20Can%20we%20talk%3F" target="_blank" rel="noopener"><span data-l="es">Consultar por WhatsApp</span><span data-l="en" lang="en">Ask on WhatsApp</span></a>
+</div></details>
+<details class="fold" id="hardening">
+<summary><h3><span data-l="es">Hardening</span><span data-l="en" lang="en">Hardening</span></h3><p><span data-l="es">Recomendaciones concretas para cerrar lo encontrado y endurecer servidores y sitios.</span><span data-l="en" lang="en">Concrete fixes to close findings and harden servers and sites.</span></p></summary>
+<div class="fold-body">
+<p class="prose"><span data-l="es">Después de encontrar los fallos, toca cerrarlos. Te ayudo a endurecer la configuración de servidores Linux, servicios expuestos y tu sitio web, con cambios concretos y explicados, no una lista genérica copiada de internet.</span><span data-l="en" lang="en">After finding the flaws, it's time to close them. I help you harden Linux servers, exposed services and your website with concrete, explained changes, not a generic list copied from the internet.</span></p>
+<div class="cols3">
+<div><h4><span data-l="es">Qué incluye</span><span data-l="en" lang="en">What's included</span></h4><ul class="ticks"><li><span data-l="es">Cierre de servicios innecesarios</span><span data-l="en" lang="en">Shutting down unnecessary services</span></li><li><span data-l="es">Permisos y usuarios</span><span data-l="en" lang="en">Permissions and users</span></li><li><span data-l="es">Cabeceras de seguridad y TLS</span><span data-l="en" lang="en">Security headers and TLS</span></li><li><span data-l="es">Buenas prácticas de contraseñas y accesos</span><span data-l="en" lang="en">Password and access best practices</span></li></ul></div>
+<div><h4><span data-l="es">Qué recibes</span><span data-l="en" lang="en">What you get</span></h4><ul class="ticks"><li><span data-l="es">Checklist aplicada a tu caso</span><span data-l="en" lang="en">Checklist tailored to your case</span></li><li><span data-l="es">Acompañamiento en los cambios</span><span data-l="en" lang="en">Support while applying changes</span></li></ul></div>
+<div><h4><span data-l="es">Ideal para</span><span data-l="en" lang="en">Best for</span></h4><ul class="ticks"><li><span data-l="es">Después de una auditoría</span><span data-l="en" lang="en">After an audit</span></li><li><span data-l="es">Servidores recién montados</span><span data-l="en" lang="en">Freshly deployed servers</span></li></ul></div>
+</div>
+<a class="btn" href="https://wa.me/18492591279?text=Hola%20Cristian%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20el%20servicio%20de%20Hardening.%20%C2%BFPodemos%20hablar%3F" data-href-es="https://wa.me/18492591279?text=Hola%20Cristian%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20el%20servicio%20de%20Hardening.%20%C2%BFPodemos%20hablar%3F" data-href-en="https://wa.me/18492591279?text=Hi%20Cristian%2C%20I%20saw%20your%20portfolio%20and%20I%27m%20interested%20in%20your%20Hardening%20service.%20Can%20we%20talk%3F" target="_blank" rel="noopener"><span data-l="es">Consultar por WhatsApp</span><span data-l="en" lang="en">Ask on WhatsApp</span></a>
+</div></details>
+<details class="fold" id="reportes">
+<summary><h3><span data-l="es">Reportes de seguridad</span><span data-l="en" lang="en">Security reports</span></h3><p><span data-l="es">Hallazgos con evidencia, severidad y pasos de remediación que tu equipo pueda seguir.</span><span data-l="en" lang="en">Findings with evidence, severity and remediation steps your team can follow.</span></p></summary>
+<div class="fold-body">
+<p class="prose"><span data-l="es">Un hallazgo que nadie entiende no se corrige. Redacto reportes con un resumen ejecutivo para la gerencia y una parte técnica con evidencia, severidad y pasos claros para el equipo que va a corregir.</span><span data-l="en" lang="en">A finding nobody understands never gets fixed. I write reports with an executive summary for management and a technical section with evidence, severity and clear steps for the team doing the fix.</span></p>
+<div class="cols3">
+<div><h4><span data-l="es">Qué incluye</span><span data-l="en" lang="en">What's included</span></h4><ul class="ticks"><li><span data-l="es">Resumen ejecutivo</span><span data-l="en" lang="en">Executive summary</span></li><li><span data-l="es">Detalle técnico con evidencia</span><span data-l="en" lang="en">Technical detail with evidence</span></li><li><span data-l="es">Severidad y prioridad</span><span data-l="en" lang="en">Severity and priority</span></li><li><span data-l="es">Pasos de remediación</span><span data-l="en" lang="en">Remediation steps</span></li></ul></div>
+<div><h4><span data-l="es">Qué recibes</span><span data-l="en" lang="en">What you get</span></h4><ul class="ticks"><li><span data-l="es">Reporte en PDF</span><span data-l="en" lang="en">PDF report</span></li><li><span data-l="es">Versión editable si la necesitas</span><span data-l="en" lang="en">Editable version if needed</span></li></ul></div>
+<div><h4><span data-l="es">Ideal para</span><span data-l="en" lang="en">Best for</span></h4><ul class="ticks"><li><span data-l="es">Equipos que ya hicieron pruebas</span><span data-l="en" lang="en">Teams that already ran tests</span></li><li><span data-l="es">Cumplimiento y auditorías</span><span data-l="en" lang="en">Compliance and audits</span></li></ul></div>
+</div>
+<a class="btn" href="https://wa.me/18492591279?text=Hola%20Cristian%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20el%20servicio%20de%20Reportes%20de%20seguridad.%20%C2%BFPodemos%20hablar%3F" data-href-es="https://wa.me/18492591279?text=Hola%20Cristian%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20el%20servicio%20de%20Reportes%20de%20seguridad.%20%C2%BFPodemos%20hablar%3F" data-href-en="https://wa.me/18492591279?text=Hi%20Cristian%2C%20I%20saw%20your%20portfolio%20and%20I%27m%20interested%20in%20your%20Security%20reports%20service.%20Can%20we%20talk%3F" target="_blank" rel="noopener"><span data-l="es">Consultar por WhatsApp</span><span data-l="en" lang="en">Ask on WhatsApp</span></a>
+</div></details>
 </section>
-<div class="crumbs"><div class="wrap"><a href="index.html"><span data-l="es">Inicio</span><span data-l="en">Home</span></a> / <span><span data-l="es">Servicios</span><span data-l="en">Services</span></span></div></div>
-<section class="block">
-  <div class="wrap sd">
-    <nav class="sd-list rv" id="sdList" aria-label="Servicios"></nav>
-    <article class="sd-panel rv spot" id="sdPanel" aria-live="polite"></article>
-  </div>
+<section class="wrap folds"><h2 class="group"><span data-l="es">Desarrollo</span><span data-l="en" lang="en">Development</span></h2>
+<details class="fold" id="desarrollo-web">
+<summary><h3><span data-l="es">Desarrollo web</span><span data-l="en" lang="en">Web development</span></h3><p><span data-l="es">Sitios para negocios, rápidos y construidos con la seguridad en mente desde el inicio.</span><span data-l="en" lang="en">Business websites, fast and built with security in mind from day one.</span></p></summary>
+<div class="fold-body">
+<p class="prose"><span data-l="es">Construyo sitios y aplicaciones web para negocios, con diseño a medida y la seguridad pensada desde el principio. Es la misma forma de trabajar que uso en mis propios proyectos, como D-Luna Learning y DL-Stock.</span><span data-l="en" lang="en">I build websites and web apps for businesses, with custom design and security built in from the start. It's the same way I work on my own projects, like D-Luna Learning and DL-Stock.</span></p>
+<div class="cols3">
+<div><h4><span data-l="es">Qué incluye</span><span data-l="en" lang="en">What's included</span></h4><ul class="ticks"><li><span data-l="es">Diseño a medida y adaptable a móvil</span><span data-l="en" lang="en">Custom, mobile-ready design</span></li><li><span data-l="es">Formularios y contacto por WhatsApp</span><span data-l="en" lang="en">Forms and WhatsApp contact</span></li><li><span data-l="es">Configuración segura del hosting</span><span data-l="en" lang="en">Secure hosting setup</span></li><li><span data-l="es">Optimización de velocidad</span><span data-l="en" lang="en">Speed optimization</span></li></ul></div>
+<div><h4><span data-l="es">Qué recibes</span><span data-l="en" lang="en">What you get</span></h4><ul class="ticks"><li><span data-l="es">Sitio publicado y funcionando</span><span data-l="en" lang="en">Live, working site</span></li><li><span data-l="es">Guía para administrarlo</span><span data-l="en" lang="en">Guide to manage it</span></li></ul></div>
+<div><h4><span data-l="es">Ideal para</span><span data-l="en" lang="en">Best for</span></h4><ul class="ticks"><li><span data-l="es">Negocios sin presencia en línea</span><span data-l="en" lang="en">Businesses with no online presence</span></li><li><span data-l="es">Profesionales independientes</span><span data-l="en" lang="en">Independent professionals</span></li></ul></div>
+</div>
+<a class="btn" href="https://wa.me/18492591279?text=Hola%20Cristian%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20el%20servicio%20de%20Desarrollo%20web.%20%C2%BFPodemos%20hablar%3F" data-href-es="https://wa.me/18492591279?text=Hola%20Cristian%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20el%20servicio%20de%20Desarrollo%20web.%20%C2%BFPodemos%20hablar%3F" data-href-en="https://wa.me/18492591279?text=Hi%20Cristian%2C%20I%20saw%20your%20portfolio%20and%20I%27m%20interested%20in%20your%20Web%20development%20service.%20Can%20we%20talk%3F" target="_blank" rel="noopener"><span data-l="es">Consultar por WhatsApp</span><span data-l="en" lang="en">Ask on WhatsApp</span></a>
+</div></details>
+<details class="fold" id="sistemas">
+<summary><h3><span data-l="es">Sistemas a medida</span><span data-l="en" lang="en">Custom systems</span></h3><p><span data-l="es">Inventario, facturación y paneles internos adaptados a tu negocio.</span><span data-l="en" lang="en">Inventory, invoicing and internal dashboards tailored to your business.</span></p></summary>
+<div class="fold-body">
+<p class="prose"><span data-l="es">Sistemas web para organizar tu negocio, como inventario, facturación con comprobantes fiscales o paneles internos. Tomo como base lo que ya construí en DL-Stock y lo adapto a cómo trabajas tú.</span><span data-l="en" lang="en">Web systems to organize your business, like inventory, invoicing with tax receipts or internal dashboards. I build on what I already made for DL-Stock and adapt it to how you work.</span></p>
+<div class="cols3">
+<div><h4><span data-l="es">Qué incluye</span><span data-l="en" lang="en">What's included</span></h4><ul class="ticks"><li><span data-l="es">Levantamiento de lo que necesitas</span><span data-l="en" lang="en">Requirements gathering</span></li><li><span data-l="es">Inventario y facturación</span><span data-l="en" lang="en">Inventory and invoicing</span></li><li><span data-l="es">Usuarios con roles y permisos</span><span data-l="en" lang="en">Users with roles and permissions</span></li><li><span data-l="es">Reportes</span><span data-l="en" lang="en">Reports</span></li></ul></div>
+<div><h4><span data-l="es">Qué recibes</span><span data-l="en" lang="en">What you get</span></h4><ul class="ticks"><li><span data-l="es">Sistema en producción</span><span data-l="en" lang="en">System in production</span></li><li><span data-l="es">Capacitación de uso</span><span data-l="en" lang="en">Usage training</span></li><li><span data-l="es">Soporte inicial</span><span data-l="en" lang="en">Initial support</span></li></ul></div>
+<div><h4><span data-l="es">Ideal para</span><span data-l="en" lang="en">Best for</span></h4><ul class="ticks"><li><span data-l="es">Ferreterías, colmados y tiendas</span><span data-l="en" lang="en">Hardware stores, groceries and shops</span></li><li><span data-l="es">Negocios que usan Excel para todo</span><span data-l="en" lang="en">Businesses running everything on Excel</span></li></ul></div>
+</div>
+<a class="btn" href="https://wa.me/18492591279?text=Hola%20Cristian%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20el%20servicio%20de%20Sistemas%20a%20medida.%20%C2%BFPodemos%20hablar%3F" data-href-es="https://wa.me/18492591279?text=Hola%20Cristian%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20el%20servicio%20de%20Sistemas%20a%20medida.%20%C2%BFPodemos%20hablar%3F" data-href-en="https://wa.me/18492591279?text=Hi%20Cristian%2C%20I%20saw%20your%20portfolio%20and%20I%27m%20interested%20in%20your%20Custom%20systems%20service.%20Can%20we%20talk%3F" target="_blank" rel="noopener"><span data-l="es">Consultar por WhatsApp</span><span data-l="en" lang="en">Ask on WhatsApp</span></a>
+</div></details>
 </section>
-<section class="block tight">
-  <div class="wrap">
-    <div class="head rv"><div><div class="eyebrow"><span data-l="es">Proceso</span><span data-l="en">Process</span></div><h2><span data-l="es">Cómo trabajo</span><span data-l="en">How I work</span></h2></div>
-      <p><span data-l="es">Todo trabajo de seguridad se hace con autorización por escrito y alcance definido.</span><span data-l="en">All security work is done with written authorization and a defined scope.</span></p></div>
-    <div class="steps sweep"><div class="rv"><h3><span data-l="es">Alcance y autorización</span><span data-l="en">Scope and authorization</span></h3><p><span data-l="es">Definimos qué se prueba y firmamos la autorización. Sin esto no empiezo.</span><span data-l="en">We define what gets tested and sign the authorization. Nothing starts without it.</span></p></div><div class="rv"><h3><span data-l="es">Reconocimiento</span><span data-l="en">Reconnaissance</span></h3><p><span data-l="es">Mapeo la superficie expuesta y entiendo cómo funciona tu sistema.</span><span data-l="en">I map the exposed surface and learn how your system works.</span></p></div><div class="rv"><h3><span data-l="es">Pruebas</span><span data-l="en">Testing</span></h3><p><span data-l="es">Pruebas manuales y con herramientas, validando cada hallazgo con cuidado.</span><span data-l="en">Manual and tool-assisted testing, carefully validating every finding.</span></p></div><div class="rv"><h3><span data-l="es">Reporte</span><span data-l="en">Report</span></h3><p><span data-l="es">Hallazgos con evidencia, severidad y pasos de corrección.</span><span data-l="en">Findings with evidence, severity and fix steps.</span></p></div><div class="rv"><h3><span data-l="es">Re-test</span><span data-l="en">Retest</span></h3><p><span data-l="es">Verifico que lo corregido de verdad quedó cerrado.</span><span data-l="en">I verify that what was fixed is actually closed.</span></p></div></div>
-  </div>
+<section class="wrap block split">
+<h2><span data-l="es">Cómo es el proceso</span><span data-l="en" lang="en">What the process looks like</span></h2>
+<ol class="steps">
+<li><h3><span data-l="es">Alcance y autorización</span><span data-l="en" lang="en">Scope and authorization</span></h3><p><span data-l="es">Definimos qué se prueba y firmamos la autorización. Sin esto no empiezo.</span><span data-l="en" lang="en">We define what gets tested and sign the authorization. Nothing starts without it.</span></p></li>
+<li><h3><span data-l="es">Reconocimiento</span><span data-l="en" lang="en">Reconnaissance</span></h3><p><span data-l="es">Reviso qué está expuesto y entiendo cómo funciona tu sistema.</span><span data-l="en" lang="en">I review what's exposed and learn how your system works.</span></p></li>
+<li><h3><span data-l="es">Pruebas</span><span data-l="en" lang="en">Testing</span></h3><p><span data-l="es">A mano y con herramientas, validando cada hallazgo.</span><span data-l="en" lang="en">By hand and with tools, validating every finding.</span></p></li>
+<li><h3><span data-l="es">Reporte</span><span data-l="en" lang="en">Report</span></h3><p><span data-l="es">Hallazgos con evidencia, severidad y pasos de corrección.</span><span data-l="en" lang="en">Findings with evidence, severity and fix steps.</span></p></li>
+<li><h3>Re-test</h3><p><span data-l="es">Verifico que lo corregido de verdad quedó cerrado.</span><span data-l="en" lang="en">I verify that what was fixed is actually closed.</span></p></li>
+</ol>
 </section>
 </main>
-<footer>
-  <div class="logo">cdeluna<b>.</b>sec</div>
-  <p><span data-l="es">Pentesting web, auditorías de seguridad y desarrollo. Santo Domingo, República Dominicana.</span><span data-l="en">Web pentesting, security audits and development. Santo Domingo, Dominican Republic.</span></p>
-  <div class="socials"><a href="https://github.com/cdelunasec" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a><a href="https://www.linkedin.com/in/cristian-de-luna-a615993aa" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21h-4z"/></svg></a><a href="https://profile.hackthebox.com/profile/019d363d-97a9-7000-80f8-97a98ddf913b" target="_blank" rel="noopener" aria-label="Hack The Box" title="Hack The Box"><svg viewBox="0 0 24 24"><path d="M12 1.5 2.9 6.75v10.5L12 22.5l9.1-5.25V6.75zm0 2.3 6.9 3.98L12 11.76 5.1 7.78zM4.9 9.5l6.1 3.52v7.03l-6.1-3.52zm8.1 10.55v-7.03l6.1-3.52v7.03z"/></svg></a><a href="https://www.credly.com/users/cristian-de-luna.58042586" target="_blank" rel="noopener" aria-label="Credly" title="Credly"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-4 12.74V22l4-2 4 2v-7.26A7 7 0 0 0 12 2zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2.2-.9 1.83-2 .3 1.45 1.41-.34 2 1.79-.94 1.79.94-.34-2 1.45-1.41-2-.3z"/></svg></a><a href="https://wa.me/18492591279" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp" data-wa><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .78.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.13-1.47-.73-1.7-.81-.23-.08-.4-.13-.56.12-.17.25-.64.81-.79.98-.14.17-.29.19-.54.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.33.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1s.9 2.43 1.02 2.6c.13.17 1.77 2.7 4.29 3.79 1.6.69 2.22.75 3.02.63.49-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg></a></div>
-  <div class="sm">© 2026 Cristian De Luna · cdeluna.sec@gmail.com</div>
-</footer>
-<button class="bot-btn" id="botBtn" aria-label="Selene"><span>☾</span> Selene</button>
-<div class="bot" id="bot" hidden>
-  <header><div>Selene<small><span data-l="es">ASISTENTE DEL PORTAFOLIO</span><span data-l="en">PORTFOLIO ASSISTANT</span></small></div><button id="botX" aria-label="Cerrar">×</button></header>
-  <div class="msgs" id="botMsgs"></div>
-  <div class="chips" id="botChips"></div>
-</div>
-<div class="tboot" id="tboot" hidden></div>
-<div class="tdock" id="tdock" hidden>
-  <div class="grip" id="grip" title="Arrastra para cambiar el ancho"></div>
-  <div class="t-head"><i></i><i></i><i></i><span>deluna@kali: ~/portfolio</span><b>● LIVE</b></div>
-  <div class="t-out" id="tOut"></div>
-  <div class="t-in"><span class="pl">┌──(deluna㉿kali)-[~/portfolio]</span><div class="row"><span class="pl">└─$</span><input id="tIn" autocomplete="off" spellcheck="false" aria-label="Comando" placeholder="type: help"></div></div>
-</div>
-<script src="assets/js/main.js"></script>
-<script src="assets/js/services.js"></script>
+<footer><div class="wrap">
+<p>Cristian De Luna<br><span>Santo Domingo, República Dominicana</span></p>
+<ul>
+<li><a href="https://github.com/cdelunasec" target="_blank" rel="noopener">GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/cristian-de-luna-a615993aa" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://profile.hackthebox.com/profile/019d363d-97a9-7000-80f8-97a98ddf913b" target="_blank" rel="noopener">Hack The Box</a></li>
+<li><a href="https://www.credly.com/users/cristian-de-luna.58042586" target="_blank" rel="noopener">Credly</a></li>
+</ul>
+</div></footer>
+<button class="selene-btn" id="seleneBtn" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13.5 2.6a7.6 7.6 0 1 0 4 10.2A6.4 6.4 0 0 1 13.5 2.6z" fill="currentColor"/></svg><span>Selene</span></button>
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>
